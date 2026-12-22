@@ -32,7 +32,8 @@ This repository contains the notebooks and charts for my LinkedIn mini-analyses 
 - **Stress & balance:** Study stress is high in both sectors (**60.2%** University, **57.9%** AMK), and life-balance stress affects roughly half of students (**49.6%** AMK, **46.8%** University).
 - **Financial difficulty vs. barrier:** High financial difficulty is higher among AMK students (**30.8%** vs. **24.5%**). As a study barrier across all rows (`n = 5,779`), finances sit at **20.7%**.
 - **Top study obstacles (unweighted, `n = 5,779`):** work commitments (**32.3%**), course workload and difficulty (**28.7%**), low study motivation (**25.5%**), finances (**20.7%**), and teaching arrangements (**18.1%**).
-- **Internships & prep:** Additional charts cover internship pay in Finland, abroad programmes, and preparatory courses by sector.
+- **Preparatory courses (`n = 5,666`, unweighted):** Not a main route into higher education; entrance-exam prep is the most common share (e.g., **15.9%** University vs. **7.6%** AMK for the current programme), while immigrant prep training is a tiny slice (**0.6%** AMK, **0.2%** University).
+- **Internships (in progress):** Additional charts cover internship pay in Finland and abroad programmes; full takeaways will be added once the internship section is finalized.
 
 ---
 
